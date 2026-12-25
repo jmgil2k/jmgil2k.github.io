@@ -1,12 +1,251 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>내 홈페이지</title>
+  <title>Joon-Min Gil - Homepage</title>
+  <meta name="description" content="Joon-Min Gil, Professor, Department of Computer Engineering, Jeju National University.">
+  <link rel="canonical" href="https://jmgil2k.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Joon-Min Gil - Homepage">
+  <meta property="og:description" content="Joon-Min Gil, Professor, Department of Computer Engineering, Jeju National University.">
+  <meta property="og:url" content="https://jmgil2k.github.io/">
+  <meta property="og:image" content="https://jmgil2k.github.io/images/profile.webp">
+  <link rel="icon" href="images/profile.webp" type="image/webp">
+  <link rel="stylesheet" href="style.css">
+  <script src="main.js" defer></script>
 </head>
 <body>
-  <h1>안녕하세요!</h1>
-  <p>제 홈페이지에 오신 것을 환영합니다.</p>
+  <header class="masthead">
+    <nav class="masthead-inner" aria-label="Main">
+      <a class="site-title" href="index.html">Homepage</a>
+      <ul>
+        <li><a href="index.html" aria-current="page">About Me</a></li>
+        <li><a href="publications.html">Publications</a></li>
+        <li><a href="domestic-conference.html">Domestic Conference</a></li>
+        <li><a href="projects.html">Projects</a></li>
+      </ul>
+      <button id="theme-toggle" type="button" aria-label="Toggle dark mode">🌙</button>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <img class="avatar" src="images/profile.webp" width="144" height="151" alt="Photo of Joon-Min Gil">
+      <div class="profile">
+        <p class="name">Joon-Min Gil <span lang="ko">(길준민)</span></p>
+        <p class="role">Professor,<br>Jeju National University</p>
+        <ul class="contact">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.800 7-13a7 7 0 0 0-7-7z"/></svg>Jeju, South Korea</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2h16v20h-6v-5h-4v5H4zM8 6v2h2V6zm6 0v2h2V6zm-6 5v2h2v-2zm6 0v2h2v-2z"/></svg>Engineering Building #4, D402</li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v2l-10 6L2 7zM2 9.300l10 6 10-6V19H2z"/></svg><a class="email" data-user="jmgil" data-host="jejunu.ac.kr" href="index.html#contact">Email</a></li>
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.900 6h-3a15 15 0 0 0-1.300-3.500A8 8 0 0 1 18.900 8zM12 4c.8 1.200 1.500 2.500 1.900 4h-3.800c.4-1.500 1.100-2.800 1.900-4zM4.300 14a8 8 0 0 1 0-4h3.400a16 16 0 0 0 0 4zm.8 2h3c.3 1.300.7 2.400 1.300 3.500A8 8 0 0 1 5.100 16zm3-8h-3a8 8 0 0 1 4.300-3.500A15 15 0 0 0 8.100 8zM12 20c-.8-1.200-1.500-2.500-1.900-4h3.800c-.4 1.500-1.100 2.800-1.900 4zm2.300-6H9.700a14 14 0 0 1 0-4h4.600a14 14 0 0 1 0 4zm.3 5.500c.6-1.100 1-2.200 1.300-3.500h3a8 8 0 0 1-4.300 3.500zm1.700-5.500a16 16 0 0 0 0-4h3.400a8 8 0 0 1 0 4z"/></svg><a href="https://ce.jejunu.ac.kr/">Department</a></li>
+        </ul>
+      </div>
+    </aside>
+
+    <main>
+      <section id="about-me" class="intro">
+      <h1 class="visually-hidden">Joon-Min Gil</h1>
+      <p>I am a Professor in the <a href="https://ce.jejunu.ac.kr/">Department of Computer Engineering</a> at <a href="http://www.jejunu.ac.kr/">Jeju National University (JNU)</a>, where I lead the Intelligent Computing Lab.</p>
+      <p>I received my B.S., M.S., and Ph.D. degrees from Korea University. Before joining JNU in September 2023, I was a professor at Daegu Catholic University and a senior research engineer at the Supercomputing Center of KISTI. My research interests include cloud computing, distributed systems, big data computing, and artificial intelligence.</p>
+      </section>
+
+      <section id="news">
+      <h2><span aria-hidden="true">🔥</span> News</h2>
+      <ul>
+        <li><strong>2026.12</strong> · Our paper on classifier-free guidance appears at <a href="publications.html#y2026">ACCV 2026</a>.</li>
+        <li><strong>2026.10</strong> · Our paper on fingerprint liveness detection was accepted to <a href="publications.html#y2026">HCIS</a> (SCIE).</li>
+        <li><strong>2026.09</strong> · Our paper on driver pedal action recognition was accepted to <a href="publications.html#y2026">HCIS</a> (SCIE).</li>
+        <li><strong>2026.06</strong> · Our paper on self-supervised denoising appeared at <a href="publications.html#y2026">PAKDD 2026</a>.</li>
+        <li><strong>2026.06</strong> · Our paper on running route recommendation received a <a href="domestic-conference.html#y2026">Best Paper Award (<span lang="ko">우수논문상</span>)</a>.</li>
+        <li><strong>2026.03</strong> · Our paper on diffusion sampling appeared at <a href="publications.html#y2026">WACV 2026</a>.</li>
+      </ul>
+      <details>
+        <summary>Show more</summary>
+        <ul>
+          <li><strong>2026.03</strong> · Our paper on power-efficient edge AI was published in <a href="publications.html#y2026">CMC</a> (SCIE).</li>
+          <li><strong>2026.02</strong> · Our paper on wind-power forecasting was published in <a href="publications.html#y2026">IEEE Access</a> (SCIE).</li>
+          <li><strong>2026.02</strong> · Our paper on open-world object detection was published in <a href="publications.html#y2026">Computers and Electrical Engineering</a> (SCIE, Q1).</li>
+          <li><strong>2026.01</strong> · Our paper on graph-based research paper classification was published in <a href="publications.html#y2026">HCIS</a> (SCIE).</li>
+          <li><strong>2025.12</strong> · Our paper on hierarchical federated learning received the <a href="domestic-conference.html#y2025">Grand Best Paper Award (<span lang="ko">최우수논문상</span>)</a>.</li>
+          <li><strong>2025.11</strong> · Our paper on container image registry placement was published in the <a href="publications.html#y2025">Journal of Cloud Computing</a> (SCIE, Q1).</li>
+        </ul>
+      </details>
+      </section>
+
+      <section id="research-interests">
+      <h2><span aria-hidden="true">🔬</span> Research Interests</h2>
+      <ul>
+        <li>Cloud Computing</li>
+        <li>Distributed Systems</li>
+        <li>Big Data Computing</li>
+        <li>Intelligent Computing &amp; Artificial Intelligence</li>
+      </ul>
+      </section>
+
+      <section id="recent-publications">
+      <h2><span aria-hidden="true">📝</span> Recent Publications</h2>
+      <article class="feature">
+        <div class="thumb c0" aria-hidden="true">ACCV</div>
+        <div>
+          <h3>CovHiS: Bridging Covariance and Subspace History for Classifier-free Guidance</h3>
+          <p>Nazmus Saqib, Masud-An Nur Islam Fahim, Gyeongmin Kim, and <strong>Joon-Min Gil</strong></p>
+          <p><em>ACCV 2026</em> · Top-tier conference</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c1" aria-hidden="true">HCIS</div>
+        <div>
+          <h3>Improving Fingerprint Liveness Detection with a Generalizable Cascaded CNN</h3>
+          <p>Nazmus Saqib, Jihun Kang, Soo Kyun Kim, and <strong>Joon-Min Gil</strong></p>
+          <p><em>HCIS</em> · Accepted, Oct. 2026 · SCIE</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c2" aria-hidden="true">HCIS</div>
+        <div>
+          <h3>Skeleton-Based Driver Pedal Action Recognition for Sudden Unintended Acceleration Verification Using Temporal Deep Learning</h3>
+          <p>HeeSeok Choi and <strong>Joon-Min Gil</strong></p>
+          <p><em>HCIS</em> · Accepted, Sept. 2026 · SCIE</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c3" aria-hidden="true">PAKDD</div>
+        <div>
+          <h3>Noise-Aware Multi-inference Self-regulation for Self-supervised Denoising</h3>
+          <p>Nazmus Saqib, Yeochan Yoon, Jaechoon Jo, and <strong>Joon-Min Gil</strong></p>
+          <p><em>PAKDD 2026</em> · Top-tier conference</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c0" aria-hidden="true">WACV</div>
+        <div>
+          <h3>OSEG: Improving Diffusion Sampling through Orthogonal Smoothed Energy Guidance</h3>
+          <p>Masud An Nur Islam Fahim, Nazmus Saqib, and <strong>Joon-Min Gil</strong></p>
+          <p><em>WACV 2026</em> · Top-tier conference</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c1" aria-hidden="true">CMC</div>
+        <div>
+          <h3>Optimizing CNN Class Granularity for Power-Efficient Edge AI in Sudden Unintended Acceleration Verification</h3>
+          <p>HeeSeok Choi and <strong>Joon-Min Gil</strong></p>
+          <p><em>CMC-Computers, Materials &amp; Continua</em> · March 2026 · SCIE</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c2" aria-hidden="true">IEEE Access</div>
+        <div>
+          <h3>Hybrid Prophet–TCN Framework for Deterministic and Probabilistic Wind-Power Forecasting</h3>
+          <p>Nazrul Amin, Yong-Woon Kim, <strong>Joon-Min Gil</strong>, Paul D. Yoo, and Yung-Cheol Byun</p>
+          <p><em>IEEE Access</em> · Vol. 14, Feb. 2026 · SCIE</p>
+        </div>
+      </article>
+      <article class="feature">
+        <div class="thumb c3" aria-hidden="true">CEE</div>
+        <div>
+          <h3>An incremental out-of-distribution learning framework for robust open-world object detection</h3>
+          <p>Muhammad Ali Iqbal, <strong>Joon-Min Gil</strong>, Soo Kyun Kim</p>
+          <p><em>Computers and Electrical Engineering</em> · Vol. 130, Feb. 2026 · SCIE (Q1)</p>
+        </div>
+      </article>
+      <p><a href="publications.html">See all publications →</a></p>
+      </section>
+
+      <section id="awards">
+      <h2><span aria-hidden="true">🎖</span> Paper Awards</h2>
+      <ul>
+        <li><strong>2026.06</strong> · <span lang="ko">우수논문상, 2026 한국데이터사이언스학회 하계종합학술대회 — 다양성 빔서치 기반 인프라 가중치 점수 함수를 활용한 지능형 러닝 순환 경로 추천 시스템</span></li>
+        <li><strong>2025.12</strong> · <span lang="ko">최우수논문상, 2025년 한국데이터사이언스학회 동계학술대회 — 계층적 연합학습에서 이력 기반 조건부 필터링을 활용한 위장 무임승차 탐지 기법</span></li>
+        <li><strong>2025.11</strong> · <span lang="ko">우수논문상, 2025년 한국사물인터넷학회 종합학술대회 논문집 — 데이터 편향 개념 이해를 위한 엔트리 기반 인공지능 교육 콘텐츠 개발</span></li>
+        <li><strong>2025.09</strong> · <span lang="ko">우수논문상, 2년 연속 수상, 제6회 한국인공지능학술대회 — LoRA 기반 LLM 미세 조정 기법을 통합한 연구 논문 분류에 관한 연구</span></li>
+        <li><strong>2025.09</strong> · <span lang="ko">우수논문상, 제6회 한국인공지능학술대회 — 엣지 기반 정확도 검증을 통한 계층적 연합학습의 악의적 클라이언트 방어 기법</span></li>
+      </ul>
+      <details>
+        <summary>Show more</summary>
+        <ul>
+          <li><strong>2025.01</strong> · <span lang="ko">우수논문상, 2025년도 한국컴퓨터정보학회논문집 — 선호 조건 및 제약 조건을 반영하는 사용자 맞춤형 OSM 경로 탐색</span></li>
+          <li><strong>2024.12</strong> · <span lang="ko">우수논문상, (사)ICT플랫폼학회 추계학술대회 — 대학 강의평가 데이터의 키워드 추출 및 GPT 기반 자동 요약</span></li>
+          <li><strong>2024.09</strong> · <span lang="ko">우수논문상, 제5회 한국 인공지능 학술대회 — 그래프 합성 신경망 기반 연구 논문 분류 시스템의 설계 및 구현</span></li>
+          <li><strong>2023.05</strong> · <span lang="ko">우수논문상-동상, 2023 한국정보처리학회 춘계학술발표대회(ASK2023) — KoBERT를 활용한 식품 게시글 카테고리 분류 모델의 설계</span></li>
+          <li><strong>2022.11</strong> · <span lang="ko">산학협동 우수상, 2022 한국정보처리학회 추계학술발표대회(ACK2022) — BERT를 활용한 반려동물 사료제품의 감성분석 모델 개발</span></li>
+          <li><strong>2022.08</strong> · <span lang="ko">우수논문상, 한국컴퓨터교육학회 2022 하계학술대회 — OS 가상화 시스템에서 메모리 공유 전략에 대한 성능 분석</span></li>
+          <li><strong>2021.11</strong> · <span lang="ko">우수논문상-장려상, 2021 한국정보처리학회 추계학술발표대회(ASK2022) — 영상처리 기반 후방위험요소 감지 시스템 연구</span></li>
+        </ul>
+      </details>
+      </section>
+
+      <section id="experience">
+      <h2><span aria-hidden="true">💼</span> Experience</h2>
+      <ul>
+        <li><strong>2023.09 – Present</strong> · Professor, Dept. of Computer Engineering, <a href="http://www.jejunu.ac.kr/">Jeju National University</a></li>
+        <li><strong>2006.03 – 2023.08</strong> · Full-time Lecturer / Assistant Professor / Associate Professor / Professor, School of Computer Software, Daegu Catholic University</li>
+        <li><strong>2012.09 – 2013.08</strong> · Visiting Researcher, Pervasive Technology Institute, Indiana University, United States</li>
+        <li><strong>2002.10 – 2006.02</strong> · Senior Research Engineer, Korea Institute of Science and Technology Information (KISTI)</li>
+        <li><strong>2001.06 – 2002.05</strong> · Post-Doc., Dept. of Computer Science, University of Illinois at Chicago, United States</li>
+        <li><strong>1998.09 – 2002.09</strong> · Research Engineer, The Institute for Basic Science, Korea University</li>
+      </ul>
+      </section>
+
+      <section id="education">
+      <h2><span aria-hidden="true">📖</span> Education</h2>
+      <ul>
+        <li><strong>2000</strong> · Ph.D. in Computer Science and Engineering, Korea University</li>
+        <li><strong>1996</strong> · M.S. in Computer Science, Korea University</li>
+        <li><strong>1994</strong> · B.S. in Computer Science, Korea University</li>
+      </ul>
+      </section>
+
+      <section id="projects">
+      <h2><span aria-hidden="true">📊</span> Research Projects</h2>
+      <article class="pub">
+        <h3>Development of Autonomic Resource Management Technique for Supporting Real-Time QoS of Massive Data-Intensive Tasks in a Container Based Serverless Environment</h3>
+        <p>Sept. 2022 – Feb. 2025 · Principal Investigator</p>
+        <p class="venue">Mid-career Researcher Program, NRF <span class="tag">200,000 KWon</span></p>
+      </article>
+      <article class="pub">
+        <h3>Development of GPU Resource Management and Task Scheduling Techniques for GPU Resource Optimization in a Container-based Serverless Environment</h3>
+        <p>June 2019 – Feb. 2022 · Principal Investigator</p>
+        <p class="venue">Basic Research Program, NRF <span class="tag">137,500 KWon</span></p>
+      </article>
+      <article class="pub">
+        <h3>Group Course: Big Data with IoT</h3>
+        <p>Sept. 2019 – Feb. 2020 · Principal Investigator</p>
+        <p class="venue">K-MOOC, National Institute for Lifelong Education, Ministry of Education <span class="tag">200,000 KWon</span></p>
+      </article>
+      <p><a href="projects.html">See all 15 projects →</a></p>
+      </section>
+
+      <section id="service">
+      <h2><span aria-hidden="true">🤝</span> Professional Service</h2>
+      <ul>
+        <li><strong>2016.01 – Present</strong> · Vice-President, Korea Information Processing Society</li>
+        <li><strong>2011.01 – Present</strong> · Associate Editor, Journal of Information Processing Systems</li>
+        <li><strong>2012.01 – Present</strong> · Associate Editor, Human-centric Computing and Information Sciences</li>
+        <li><strong>2023.09 – Present</strong> · Associate Editor, Culture and Convergence (IT &amp; AI)</li>
+        <li><strong>2017.01 – 2021.12</strong> · Editor-in-Chief, KIPS Transactions on Software and Data Engineering</li>
+        <li><strong>2018.03 – 2020.02</strong> · Vice-Editor-in-Chief, Journal of KACE (Korean Association of Computer Education)</li>
+        <li><strong>2017.03 – 2018.02</strong> · Editor, Journal of KIISE (Korean Institute of Information Scientists and Engineers)</li>
+        <li><strong>2006.09 – 2018.02</strong> · Editor, Journal of KACE (Korean Association of Computer Education)</li>
+        <li><strong>Member</strong> · IEEE Computer Society, <a href="http://www.kips.or.kr/">KIPS</a>, <a href="http://www.kiise.or.kr/">KIISE</a>, <a href="https://ki-it.or.kr/">KIIT</a>, <a href="https://kace.jams.or.kr/co/main/jmMain.kci">KACE</a></li>
+      </ul>
+      </section>
+
+      <section id="contact">
+      <h2><span aria-hidden="true">📮</span> Contact</h2>
+      <ul>
+        <li><strong>Email</strong> · jmgil (at) jejunu.ac.kr, joonmin.gil (at) gmail.com</li>
+        <li><strong>Office</strong> · Engineering Building #4, D402</li>
+        <li><strong>Address</strong> · 102 Jejudaehak-ro, Jeju-si, Special Self-Governing Province, 63243, Republic of Korea</li>
+      </ul>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>Intelligent Computing Lab, Department of Computer Engineering, Jeju National University<br>
+    102 Jejudaehak-ro, Jeju-si, Special Self-Governing Province, 63243, Republic of Korea</p>
+  </footer>
 </body>
 </html>
